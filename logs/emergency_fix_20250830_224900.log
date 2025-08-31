@@ -1,0 +1,22 @@
+2025-08-30 22:49:00,327 - INFO - Emergency database schema initialized
+2025-08-30 22:49:00,327 - INFO - Starting emergency extraction for 5 test stocks
+2025-08-30 22:49:01,840 - INFO - Processing 1/5: HDFCBANK
+2025-08-30 22:49:01,840 - INFO - Extracting HDFCBANK from https://www.screener.in/company/HDFCBANK/
+2025-08-30 22:49:07,744 - INFO - HDFCBANK: Emergency extraction completed in 5.90s
+2025-08-30 22:49:07,747 - INFO - HDFCBANK: Emergency data saved successfully
+2025-08-30 22:49:09,752 - INFO - Processing 2/5: TCS
+2025-08-30 22:49:09,752 - INFO - Extracting TCS from https://www.screener.in/company/TCS/
+2025-08-30 22:49:14,909 - INFO - TCS: Emergency extraction completed in 5.16s
+2025-08-30 22:49:14,912 - INFO - TCS: Emergency data saved successfully
+2025-08-30 22:49:16,918 - INFO - Processing 3/5: RELIANCE
+2025-08-30 22:49:16,918 - INFO - Extracting RELIANCE from https://www.screener.in/company/RELIANCE/
+2025-08-30 22:49:22,054 - INFO - RELIANCE: Emergency extraction completed in 5.14s
+2025-08-30 22:49:22,057 - INFO - RELIANCE: Emergency data saved successfully
+2025-08-30 22:49:24,062 - INFO - Processing 4/5: INFY
+2025-08-30 22:49:24,062 - INFO - Extracting INFY from https://www.screener.in/company/INFY/
+2025-08-30 22:49:29,212 - INFO - INFY: Emergency extraction completed in 5.15s
+2025-08-30 22:49:29,216 - INFO - INFY: Emergency data saved successfully
+2025-08-30 22:49:31,221 - INFO - Processing 5/5: ICICIBANK
+2025-08-30 22:49:31,221 - INFO - Extracting ICICIBANK from https://www.screener.in/company/ICICIBANK/
+2025-08-30 22:49:36,370 - INFO - ICICIBANK: Emergency extraction completed in 5.15s
+2025-08-30 22:49:36,373 - INFO - ICICIBANK: Emergency data saved successfully

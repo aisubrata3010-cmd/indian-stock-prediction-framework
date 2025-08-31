@@ -1,0 +1,82 @@
+2025-08-30 22:31:35,546 - INFO - Enhanced database schema initialized
+2025-08-30 22:31:43,092 - INFO - Starting extraction for 20 stocks
+2025-08-30 22:31:43,092 - INFO - Processing 1/20: HDFCBANK
+2025-08-30 22:31:43,092 - INFO - Extracting HDFCBANK from https://www.screener.in/company/HDFCBANK/
+2025-08-30 22:33:06,226 - INFO - HDFCBANK: AJAX wait completed in 82.52s, 0/3 conditions met
+2025-08-30 22:33:56,373 - ERROR - HDFCBANK: Extraction failed: Message: invalid selector: An invalid or illegal selector was specified
+  (Session info: chrome=139.0.7258.155); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidselectorexception
+Stacktrace:
+0   chromedriver                        0x0000000103496e00 cxxbridge1$str$ptr + 2742224
+1   chromedriver                        0x000000010348ed00 cxxbridge1$str$ptr + 2709200
+2   chromedriver                        0x0000000102fd90b8 cxxbridge1$string$len + 90520
+3   chromedriver                        0x0000000102fded70 cxxbridge1$string$len + 114256
+4   chromedriver                        0x0000000102fe10b4 cxxbridge1$string$len + 123284
+5   chromedriver                        0x0000000102fe115c cxxbridge1$string$len + 123452
+6   chromedriver                        0x00000001030201d4 cxxbridge1$string$len + 381620
+7   chromedriver                        0x0000000103061980 cxxbridge1$string$len + 649824
+8   chromedriver                        0x00000001030148f4 cxxbridge1$string$len + 334292
+9   chromedriver                        0x000000010345a478 cxxbridge1$str$ptr + 2494024
+10  chromedriver                        0x000000010345d6a4 cxxbridge1$str$ptr + 2506868
+11  chromedriver                        0x000000010343b3b0 cxxbridge1$str$ptr + 2366848
+12  chromedriver                        0x000000010345df4c cxxbridge1$str$ptr + 2509084
+13  chromedriver                        0x000000010342c4a8 cxxbridge1$str$ptr + 2305656
+14  chromedriver                        0x000000010347d644 cxxbridge1$str$ptr + 2637844
+15  chromedriver                        0x000000010347d7d0 cxxbridge1$str$ptr + 2638240
+16  chromedriver                        0x000000010348e94c cxxbridge1$str$ptr + 2708252
+17  libsystem_pthread.dylib             0x00000001853bbc0c _pthread_start + 136
+18  libsystem_pthread.dylib             0x00000001853b6b80 thread_start + 8
+
+2025-08-30 22:33:58,379 - INFO - Processing 2/20: ICICIBANK
+2025-08-30 22:33:58,379 - INFO - Extracting ICICIBANK from https://www.screener.in/company/ICICIBANK/
+2025-08-30 22:35:21,295 - INFO - ICICIBANK: AJAX wait completed in 82.65s, 0/3 conditions met
+2025-08-30 22:36:11,483 - ERROR - ICICIBANK: Extraction failed: Message: invalid selector: An invalid or illegal selector was specified
+  (Session info: chrome=139.0.7258.155); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidselectorexception
+Stacktrace:
+0   chromedriver                        0x0000000103496e00 cxxbridge1$str$ptr + 2742224
+1   chromedriver                        0x000000010348ed00 cxxbridge1$str$ptr + 2709200
+2   chromedriver                        0x0000000102fd90b8 cxxbridge1$string$len + 90520
+3   chromedriver                        0x0000000102fded70 cxxbridge1$string$len + 114256
+4   chromedriver                        0x0000000102fe10b4 cxxbridge1$string$len + 123284
+5   chromedriver                        0x0000000102fe115c cxxbridge1$string$len + 123452
+6   chromedriver                        0x00000001030201d4 cxxbridge1$string$len + 381620
+7   chromedriver                        0x0000000103061980 cxxbridge1$string$len + 649824
+8   chromedriver                        0x00000001030148f4 cxxbridge1$string$len + 334292
+9   chromedriver                        0x000000010345a478 cxxbridge1$str$ptr + 2494024
+10  chromedriver                        0x000000010345d6a4 cxxbridge1$str$ptr + 2506868
+11  chromedriver                        0x000000010343b3b0 cxxbridge1$str$ptr + 2366848
+12  chromedriver                        0x000000010345df4c cxxbridge1$str$ptr + 2509084
+13  chromedriver                        0x000000010342c4a8 cxxbridge1$str$ptr + 2305656
+14  chromedriver                        0x000000010347d644 cxxbridge1$str$ptr + 2637844
+15  chromedriver                        0x000000010347d7d0 cxxbridge1$str$ptr + 2638240
+16  chromedriver                        0x000000010348e94c cxxbridge1$str$ptr + 2708252
+17  libsystem_pthread.dylib             0x00000001853bbc0c _pthread_start + 136
+18  libsystem_pthread.dylib             0x00000001853b6b80 thread_start + 8
+
+2025-08-30 22:36:13,490 - INFO - Processing 3/20: AXISBANK
+2025-08-30 22:36:13,490 - INFO - Extracting AXISBANK from https://www.screener.in/company/AXISBANK/
+2025-08-30 22:37:36,283 - INFO - AXISBANK: AJAX wait completed in 82.45s, 0/3 conditions met
+2025-08-30 22:38:26,544 - ERROR - AXISBANK: Extraction failed: Message: invalid selector: An invalid or illegal selector was specified
+  (Session info: chrome=139.0.7258.155); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidselectorexception
+Stacktrace:
+0   chromedriver                        0x0000000103496e00 cxxbridge1$str$ptr + 2742224
+1   chromedriver                        0x000000010348ed00 cxxbridge1$str$ptr + 2709200
+2   chromedriver                        0x0000000102fd90b8 cxxbridge1$string$len + 90520
+3   chromedriver                        0x0000000102fded70 cxxbridge1$string$len + 114256
+4   chromedriver                        0x0000000102fe10b4 cxxbridge1$string$len + 123284
+5   chromedriver                        0x0000000102fe115c cxxbridge1$string$len + 123452
+6   chromedriver                        0x00000001030201d4 cxxbridge1$string$len + 381620
+7   chromedriver                        0x0000000103061980 cxxbridge1$string$len + 649824
+8   chromedriver                        0x00000001030148f4 cxxbridge1$string$len + 334292
+9   chromedriver                        0x000000010345a478 cxxbridge1$str$ptr + 2494024
+10  chromedriver                        0x000000010345d6a4 cxxbridge1$str$ptr + 2506868
+11  chromedriver                        0x000000010343b3b0 cxxbridge1$str$ptr + 2366848
+12  chromedriver                        0x000000010345df4c cxxbridge1$str$ptr + 2509084
+13  chromedriver                        0x000000010342c4a8 cxxbridge1$str$ptr + 2305656
+14  chromedriver                        0x000000010347d644 cxxbridge1$str$ptr + 2637844
+15  chromedriver                        0x000000010347d7d0 cxxbridge1$str$ptr + 2638240
+16  chromedriver                        0x000000010348e94c cxxbridge1$str$ptr + 2708252
+17  libsystem_pthread.dylib             0x00000001853bbc0c _pthread_start + 136
+18  libsystem_pthread.dylib             0x00000001853b6b80 thread_start + 8
+
+2025-08-30 22:38:28,550 - INFO - Processing 4/20: SBIN
+2025-08-30 22:38:28,551 - INFO - Extracting SBIN from https://www.screener.in/company/SBIN/
